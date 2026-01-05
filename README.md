@@ -1,3 +1,5 @@
+![Header](https://capsule-render.vercel.app/render?type=wave&color=auto&height=200&section=header&text=Selamat%20Datang&fontSize=70)
+
 # Halo, saya betbet25test1-code! 👋
 
 Selamat datang di profil GitHub saya.
